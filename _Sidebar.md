@@ -11,7 +11,7 @@ pass: `2Hard2Guess`
 User: `sa` <br/>
 PSWD: `7XH2LKkkctEp`
 
-### Rebuild failed at **Ctrl+Alt+Del** <br/>
+### Rebuild failed at **WWPeBuild** <br/>
 pass: `m@D3!tB1ld`
 
 ### iDRAC
