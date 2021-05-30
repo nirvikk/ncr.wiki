@@ -3,6 +3,8 @@
 Populate `C:\serverlist.txt` with list of remote computers
 Replace `NCRDataPump Service` with relevant servicename
 
+### Run the following commands on **Windows Powershell**
+
 ## Get status of service for a number of servers
 
 `Get-Service -Computername (Get-Content -path “c:\serverlist.txt”) -Name "NCRDataPump Service" | Select-Object MachineName,Name,Displayname,Status | Sort-Object Status`
