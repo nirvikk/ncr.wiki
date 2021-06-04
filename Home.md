@@ -4,7 +4,7 @@ Welcome to the ncr wiki!
 ## Useful servers and links
 
 ### Terminal Servers
-> `NNORSOVMGW001 : 153.51.11.21`
+> `NNORSOVMGW001 : 153.51.11.21` <br/> `NNORSOVMGW002 : 153.51.11.22`
 ***
 
 ### R10 Application Servers
@@ -20,3 +20,10 @@ Welcome to the ncr wiki!
 ### Rabbit MQ Servers
 > `NCDWR10RQP0001` `NCDWR10RQP0002` `NCDWR10RQP0003` `NCDWR10RQP0004` `NCDWR10RQP0005` `NCDWR10RQP0006` `NCDWR10RQP0007` `NCDWR10RQP0008` <br/>
 Clusters: `NCDWR10RQP1MQ1` `NCDWR10RQP1MQ2` `NCDWR10RQP1MQ3` `NCDWR10RQP1MQ4` 
+
+***
+### Rabbit MQ GUI
+> [RabbitMQ 1](​http://ncdwr10rqp1mq1:15672/) <br/>
+[RabbitMQ 2](​http://ncdwr10rqp1mq2:15672/) <br/>
+[RabbitMQ 3](​http://ncdwr10rqp1mq3:15672/) <br/>
+[RabbitMQ 4](​http://ncdwr10rqp1mq4:15672/) <br/>
