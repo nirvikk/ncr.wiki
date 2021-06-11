@@ -1,6 +1,7 @@
 ## Check for the list of transactions that have occurred in a store for the specified date ​per POS
 
-### Use relevant 'TDM' database on HQ, and 'TDM' database on RS.
+### Use relevant 'TDM' database on HQ `NCDWR10DBP2SQ1\STORETRN`, and 'TDM' database on RS.
+
 
 ### Query
 
