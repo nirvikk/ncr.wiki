@@ -19,4 +19,9 @@ and tc.TouchPointId = 'XXX'`<br/>
 --and TranStatus in (4) --4(normal), 9(Resumed), 10(Returned), 13(Suspended), 19(Void)
 order by TranId`
 ### Copy data from **CompressedXML** column
+![CompressedXML](https://github.com/nirvikk/ncr/blob/master/CompressedXML.png)
+***
+## Convert compressed data to XML (Tlog)
+* Launch `ConvertCompressedXML.exe` from `Y:\Tools` folder in **Terminal Server 2**
+* Rest is self explanatory
 
