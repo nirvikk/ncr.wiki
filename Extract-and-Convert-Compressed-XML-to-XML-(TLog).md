@@ -23,5 +23,6 @@ and tc.TouchPointId = 'XXX'`<br/>
 ***
 ## Convert compressed data to XML (Tlog)
 * Launch `ConvertCompressedXML.exe` from `Y:\Tools` folder in **Terminal Server 2**
-* Rest is self explanatory
+* Paste the data from above to the field and press `Convert To XML`
+* Save **XML Result** into a text editor
 
