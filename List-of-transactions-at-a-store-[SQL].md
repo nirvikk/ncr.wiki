@@ -21,6 +21,6 @@ and h.BusinessDate = '2019-03-18'
 `and r.CreationTouchPoint is not null
 and h.IsTrainingMode = 0
 --and TranId = 6229
---and t.PaidAmount > 20
-and r.TranStatus in ('4', '9','10' )
+--and t.PaidAmount > 20`<br/>
+`and r.TranStatus in ('4', '9','10' )
 order by h.TranId`
