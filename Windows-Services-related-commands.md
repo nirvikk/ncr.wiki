@@ -13,3 +13,8 @@ Replace `NCRDataPump Service` with relevant servicename
 
 `Get-Content C:\Serverlist.txt | ForEach-Object { Start-Service -InputObject $(Get-Service -Computer $_ -Name "NCRDataPump Service") }`
 
+***
+
+### Restart POS remotely
+* Login to any RS
+* Run the following command on cmd: `shutdown -r -m \\5619smsssc082 -t 0`
