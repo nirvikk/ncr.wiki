@@ -3,7 +3,7 @@ Welcome to the ncr wiki!
 ***
 ## Useful servers and links
 
-### Terminal Servers
+### Terminal Servers | [Login](http://153.51.11.2:900/)
 > `NNORSOVMGW001 : 153.51.11.21` <br/> `NNORSOVMGW002 : 153.51.11.22`
 ***
 
