@@ -18,3 +18,9 @@ Replace `NCRDataPump Service` with relevant servicename
 ### Restart POS remotely
 * Login to any RS
 * Run the following command on cmd: `shutdown -r -m \\5619smsssc082 -t 0`
+
+***
+
+### Copy client folder to a workstation [Scenario]
+* Login to Terminal Server 2
+* Run the following command on cmd: `xcopy D:\Nirvik\client \\9192smssws100\c$\windows\temp\client /E /H /C /I`
