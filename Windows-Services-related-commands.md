@@ -24,3 +24,6 @@ Replace `NCRDataPump Service` with relevant servicename
 ### Copy client folder to a workstation [Scenario]
 * Login to Terminal Server 2
 * Run the following command on cmd: `xcopy D:\Nirvik\client \\9192smssws100\c$\windows\temp\client /E /H /C /I`
+### OR
+* Navigate to `D:\Nirvik\client` folder on TS2
+* Run `CopyClientFolder.bat`
