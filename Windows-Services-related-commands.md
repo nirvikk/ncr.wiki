@@ -1,6 +1,6 @@
 ### Login to any server. In this case, store RS <br/>
 
-Populate `C:\serverlist.txt` with list of remote computers
+Populate `C:\serverlist.txt` with list of remote computers <br/>
 Replace `NCRDataPump Service` with relevant servicename
 
 ### Run the following commands on **Windows Powershell**
